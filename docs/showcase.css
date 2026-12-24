@@ -61,6 +61,8 @@ h3 span { font-weight:550; margin-left:6px; font-size:.73em; letter-spacing:0 }
 .photo img:not([hidden]) { height:100%; object-fit:cover }
 .photo::after { content:""; position:absolute; inset:0; border:1px solid #20190010; border-radius:inherit }
 .pair .photo { aspect-ratio:1.5 }
+#bq40z80 { scroll-margin-top:18px }
+.pick { display:inline-block; padding:4px 9px; background:#f8e7d8; color:var(--accent); border-radius:6px; font-size:13px; font-weight:650; vertical-align:middle; white-space:nowrap }
 .board img:not([hidden]) { width:66.667%; height:150%; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%) rotate(-90deg) }
 figcaption { margin-top:19px }
 .block p { font-size:16px; color:var(--secondary-ink); margin-top:8px; text-wrap:pretty }
