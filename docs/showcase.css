@@ -86,6 +86,9 @@ aside a { margin-left:auto }
 .highlights li { position:relative; padding-left:18px; margin:8px 0 }
 .highlights li::before { content:""; position:absolute; top:.61em; left:0; width:6px; height:6px; border-radius:50%; background:#ff8a53 }
 .highlights strong { color:#ffb789 }
+.highlights .featured { margin-top:15px }
+.featured strong { display:block; font-size:1.08em }
+.featured span { display:block; font-size:.94em; margin-top:2px }
 .highlights a:hover { color:#fff; text-decoration:underline; text-underline-offset:4px }
 .product .hero .option { color:#e2cdc1; font-size:13px; margin:12px 0 0 18px }
 .buy { align-items:center; background:#f0eee9; padding:12px 4%; border-radius:16px; margin-bottom:28px }
