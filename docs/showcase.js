@@ -8,7 +8,7 @@ if (document.querySelector('.product')) {
 }
 
 const styles = document.querySelectorAll('.styles button');
-const screens = document.querySelectorAll('.display img');
+const screens = document.querySelectorAll('.demo .display img');
 styles.forEach((button, index) => {
   button.addEventListener('click', () => {
     styles.forEach((item, i) => {
@@ -56,4 +56,19 @@ if (typeof HTMLDialogElement !== 'undefined') {
       viewer.showModal();
     });
   }
+}
+
+const chooser = document.querySelector('.phone-switch');
+if (chooser) {
+  const choices = chooser.querySelectorAll('button');
+  for (const choice of choices) {
+    choice.addEventListener('click', () => {
+      for (const button of choices) {
+        const active = choice === button;
+        button.setAttribute('aria-pressed', String(active));
+        document.getElementById(button.getAttribute('aria-controls')).classList.toggle('selected', active);
+      }
+    });
+  }
+  chooser.hidden = false;
 }

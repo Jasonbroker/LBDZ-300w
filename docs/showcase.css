@@ -32,11 +32,11 @@ nav a[aria-current]::after { content:""; position:absolute; inset:auto 0 0; heig
 .cover:not([hidden]) { position:absolute; inset:0; height:100%; object-fit:cover; object-position:50% 63%; z-index:-2 }
 .product .hero::before {
   content:""; position:absolute; inset:0; z-index:-1;
-  background:linear-gradient(90deg,transparent 48%,#130a0480 63%,#0a0604c7 100%);
+  background:linear-gradient(90deg,transparent 44%,#130a04ac 60%,#0a0604db 100%);
 }
 .lead { display:flex; align-items:center; justify-content:space-between }
-.product .lead { justify-content:flex-end; min-height:clamp(320px,42vw,850px) }
-.product .lead>div { width:38% }
+.product .lead { justify-content:flex-end; min-height:clamp(390px,44vw,850px) }
+.product .lead>div { width:40%; padding:32px 0 }
 .eyebrow { display:flex; gap:10px; align-items:center; font-weight:600; letter-spacing:1.5px; font-size:14px }
 .eyebrow::before { content:""; width:24px; height:3px; background:#ff7535 }
 h1 { font-size:clamp(44px,6.7vw,90px); letter-spacing:-.052em; line-height:1.06; margin:14px 0 12px }
@@ -79,7 +79,22 @@ aside a { margin-left:auto }
 .album details { margin-top:16px; font-size:15px }
 .album summary { cursor:pointer; font-weight:620; color:var(--accent) }
 .album details p { max-width:50em; font-size:15px }
-.buy { align-items:center }
+/* Product */
+.highlights { list-style:none; margin:22px 0 0; padding:0; font-size:clamp(15px,1.29vw,18px); color:#fff4ec }
+.highlights li { position:relative; padding-left:18px; margin:8px 0 }
+.highlights li::before { content:""; position:absolute; top:.61em; left:0; width:6px; height:6px; border-radius:50%; background:#ff8a53 }
+.highlights strong { color:#ffb789 }
+.highlights a:hover { color:#fff; text-decoration:underline; text-underline-offset:4px }
+.product .hero .option { color:#e2cdc1; font-size:13px; margin:12px 0 0 18px }
+.buy { align-items:center; background:#f0eee9; padding:12px 4%; border-radius:16px; margin-bottom:28px }
+.buy h3 { font-size:24px }
+.firmware-link { display:grid; grid-template-columns:1fr 43%; gap:8%; align-items:center }
+.firmware-link .eyebrow { color:var(--secondary-ink); margin-bottom:14px }
+.firmware-link .primary { background:#23211f; color:white }
+.firmware-link .display { box-shadow:0 12px 28px #3816051c }
+.firmware-link p { max-width:28em }
+.firmware-link a:hover { color:var(--accent) }
+.firmware-link .primary:hover { color:white; background:#783522 }
 dl div { padding:15px 0; gap:18px }
 dl div+div { border-top:1px solid var(--hair) }
 dt { color:var(--secondary-ink); font-size:14px }
@@ -111,9 +126,38 @@ small { display:inline-block; letter-spacing:0; font-size:14px; font-weight:550;
 .triplet { grid-template-columns:repeat(3,1fr) }
 .triplet h3 { font-size:22px }
 .triplet .photo { border-radius:10px }
+/* Optional Bluetooth module and WeChat simulator captures */
+.block .intro { margin-top:-10px; max-width:48em; font-size:17px }
+.expansion small { margin:0 0 0 8px; color:var(--accent); font-weight:630; vertical-align:middle }
+.expansion h2 small { padding:5px 10px; border-radius:6px; background:#f8e7d8 }
+.expansion h3 { font-size:24px }
+.radio-features { display:grid; grid-template-columns:1fr 40%; align-items:center; gap:7%; margin:28px 0; padding:28px 4%; border-radius:18px; background:#f1eee8 }
+.radio-features .photo { border-radius:9px; max-width:390px; justify-self:end }
+.radio-features p { max-width:28em; margin-top:14px }
+.modules { display:grid; grid-template-columns:1fr 1fr; gap:7% }
+.modules>div { display:flex; flex-direction:column; align-items:flex-start }
+.modules p { flex:1 }
+.modules a { color:var(--accent); margin-top:12px; font-weight:600; font-size:15px }
+.modules a:hover { text-decoration:underline }
+.phones { margin:30px 0 0; gap:4%; text-align:center }
+.phones .photo { width:82%; max-width:272px; margin:auto; border:6px solid #232323; border-radius:12% / 5.7%; box-shadow:0 12px 24px #201a121c }
+.phones .photo img:not([hidden]) { height:auto }
+.phones .photo:hover img { scale:1 }
+.phones figcaption { margin:24px auto 0; max-width:18em }
+.phones figcaption p { font-size:15px }
+.wechat .shot-note { text-align:center; margin-top:26px; font-size:13px }
+.phone-switch { display:none }
 @media (max-width:950px) {
   .frame { width:91% }
-  .product .lead>div { width:40% }
+  .product .lead>div { width:43% }
+  .cover:not([hidden]) { object-position:68% 50% }
+  .highlights { font-size:14px }
+  .product .hero .option { font-size:12px }
+  .radio-features { gap:4%; padding:24px }
+  .block .intro { font-size:15px }
+  .firmware .actions { flex-wrap:wrap }
+  .phones .photo { width:94% }
+  .buy h3 { font-size:21px }
   .versions { gap:14px }
   article { padding:22px 18px }
   .actions { gap:14px; font-size:14px }
@@ -138,7 +182,29 @@ small { display:inline-block; letter-spacing:0; font-size:14px; font-weight:550;
   .product .lead { min-height:0; padding:65% 0 30px }
   .hero .cover:not([hidden]) { height:auto; aspect-ratio:1.44; object-position:26% 50% }
   .product .hero::before { background:linear-gradient(transparent 66%,#140e0a); height:auto; aspect-ratio:1.44; bottom:auto }
-  .product .lead>div { width:auto }
+  .product .lead>div { width:auto; padding:0 }
+  .highlights { font-size:clamp(13px,3.8vw,16px); margin-top:14px }
+  .highlights li { margin:6px 0; padding-left:15px }
+  .product .hero .option { margin:10px 0 0 15px }
+  .product .actions { font-size:14px; gap:16px }
+  .firmware-link,.radio-features,.modules { grid-template-columns:1fr; gap:20px }
+  .firmware-link .display { grid-row:1; width:100%; max-width:420px; justify-self:center }
+  .firmware-link .actions { margin-top:16px }
+  .modules>div+div { padding-top:18px; border-top:1px solid var(--hair) }
+  .radio-features { padding:18px; margin:20px 0 24px }
+  .radio-features .photo { justify-self:center }
+  .radio-features p { margin-top:8px }
+  .expansion h3 { font-size:21px }
+  .expansion small { font-size:13px }
+  .phone-switch:not([hidden]) { display:flex; background:#ece9e3; border-radius:12px; margin:22px auto; padding:4px; max-width:400px }
+  .phone-switch button { flex:1; padding:8px 0; border-radius:9px; font-size:14px }
+  .phone-switch [aria-pressed=true] { background:#fff; color:var(--accent); font-weight:650; box-shadow:0 1px 4px #2b170512 }
+  .phone-switch:not([hidden])+.phones figure:not(.selected) { display:none }
+  .phones.triplet { margin-top:0; gap:24px }
+  .phones .photo { width:75%; max-width:262px }
+  .phones figcaption { margin-top:18px }
+  .wechat .shot-note { margin-top:14px }
+  .block .intro { margin-top:0 }
   .eyebrow { font-size:12px; letter-spacing:1px }
   .eyebrow::before { width:18px }
   h1 { font-size:clamp(50px,13vw,70px); margin:9px 0 7px }
@@ -152,7 +218,7 @@ small { display:inline-block; letter-spacing:0; font-size:14px; font-weight:550;
   aside { margin-top:20px; padding:14px 16px }
   .mosaic { grid-template-columns:1fr 1fr; grid-template-rows:2fr 1fr; aspect-ratio:8/9; gap:8px }
   .mosaic a:first-child { grid-row:auto; grid-column:span 2 }
-  .buy { gap:6px }
+  .buy { gap:6px; padding:18px 5% 6px; margin-bottom:22px }
   .buy dl div { gap:10px }
   dd button { min-height:44px }
   dd { font-size:16px }
@@ -174,7 +240,7 @@ small { display:inline-block; letter-spacing:0; font-size:14px; font-weight:550;
   nav, dt, dd button { font-size:12px }
   dd { font-size:14px }
   .buy dl div { display:block; padding:8px 0 }
-  .actions { gap:12px }
+  .actions, .product .actions { gap:12px; font-size:13px }
   footer { gap:10px; font-size:12px }
   .styles button { padding:5px 10px }
 }

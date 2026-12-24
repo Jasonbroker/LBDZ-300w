@@ -6,8 +6,8 @@
   <title>Solis 固件 · PD300W 正式版与蓝牙 Beta</title>
   <meta name="description" content="狼兵电子 PD300W 的非官方触屏固件。查看 Solis 模拟界面、下载正式版和蓝牙 Beta，了解微信小程序和蓝牙保护板功能。">
   <link rel="icon" href="sun.svg">
-  <link rel="stylesheet" href="showcase.css">
-  <script defer src="showcase.js"></script>
+  <link rel="stylesheet" href="showcase.css?v=4">
+  <script defer src="showcase.js?v=4"></script>
 </head>
 <body>
 <div class="showcase firmware" id="top">
@@ -27,8 +27,8 @@
         <div>
           <div class="eyebrow">PD300W · 非官方触屏固件</div>
           <h1>Solis<span>.</span></h1>
-          <p>电池功率、端口功率分开显示。<br>轻点电量，查看每节电压。</p>
-          <div class="actions"><a class="primary" href="#download">选择版本 <span>↓</span></a><a href="manual.html">在线试用 →</a></div>
+          <p>分开显示端口功率与电池功率。<br>选装蓝牙模块，手机也能看。</p>
+          <div class="actions"><a class="primary" href="#download">下载固件 <span>↓</span></a><a href="#bluetooth">蓝牙扩展 ↓</a><a href="manual.html">在线试用 →</a></div>
         </div>
         <figure class="demo">
           <div class="display">
@@ -42,6 +42,45 @@
         </figure>
       </div>
     </section>
+    <section class="frame block features" id="standard">
+      <div class="heading"><h2>基础功能</h2><span>无需蓝牙模块 · 触屏模拟界面</span></div>
+      <div class="triplet">
+        <figure><a class="photo" href="screens/port1.png"><img src="screens/port1.png" width="480" height="320" alt="USB1 正以 65 W 输出，可单独设置协议开关"></a><figcaption><h3>分路管理</h3><p>点开端口，查看功率、电压和电流，选择快充协议。</p></figcaption></figure>
+        <figure><a class="photo" href="screens/battery.png"><img src="screens/battery.png" width="480" height="320" alt="六串电池详情，标出最高与最低电芯电压"></a><figcaption><h3>电芯详情</h3><p>有线连接 BQ40Z80，点首页电量，查看单节电压、压差和循环次数。</p></figcaption></figure>
+        <figure><a class="photo" href="recording.png"><img src="recording.png" width="480" height="320" alt="单体均压曲线和累计电量"></a><figcaption><h3>充放电记录</h3><p>每 1–10 分钟采样一次，回看电压曲线与累计电量。</p></figcaption></figure>
+      </div>
+    </section>
+    <section class="frame block expansion" id="bluetooth">
+      <div class="heading"><h2>蓝牙模块 <small>可选插件</small></h2><a href="bluetooth.html#features">兼容型号与功能 →</a></div>
+      <p class="intro">一块模块可以同时连接第三方蓝牙保护板和手机。沿用有线保护板，也能开启手机查看。</p>
+      <div class="radio-features">
+        <div>
+          <h3>保护板数据同步</h3>
+          <p>在「设置 → 保护板 → 蓝牙连接」按编号选板，下次自动重连。同步电量、整包电压、电流和每节电压。</p>
+          <p>目前已适配锂安 LABMS B103-30A，可在机身查看保护记录、修改支持的参数。</p>
+        </div>
+        <a class="photo" href="bluetooth/scan.png"><img src="bluetooth/scan.png" width="480" height="320" loading="lazy" alt="PD300 设置页按编号选择蓝牙保护板的模拟界面"></a>
+      </div>
+      <div class="modules">
+        <div><h3>CH582F <small>Beta 4 配套</small></h3><p>Super Mini 已装机验证。用小板 USB 刷写，接入主板 C/D/G。</p><a href="bluetooth.html#wiring">查看 CH582F 接线 →</a></div>
+        <div><h3>ESP32-C3 <small>开发版</small></h3><p>同样接 C/D/G，支持微信蓝牙升级。双角色已独立测试，尚待装机验证。</p><a href="bluetooth.html#c3">查看 C3 接线与版本说明 →</a></div>
+      </div>
+    </section>
+    <section class="frame block wechat" id="wechat">
+      <div class="heading"><h2>微信小程序</h2><a href="bluetooth.html#phone">如何连接手机 →</a></div>
+      <p class="intro">在「设置 → 高级」开启手机查看，用 Solis 连接附近的 PD300W。充放电和保护参数在机身设置。</p>
+      <div class="phone-switch" role="group" aria-label="选择小程序截图" hidden>
+        <button type="button" aria-pressed="true" aria-controls="monitor">实时监测</button>
+        <button type="button" aria-pressed="false" aria-controls="cells">电芯详情</button>
+        <button type="button" aria-pressed="false" aria-controls="device">设备管理</button>
+      </div>
+      <div class="phones triplet">
+        <figure id="monitor" class="selected"><a class="photo" href="wechat/monitor.png"><img src="wechat/monitor.png" width="367" height="794" loading="lazy" alt="小程序实时监测，电量 84%，USB1 和 USB2 合计输出 55 W"></a><figcaption><h3>实时监测</h3><p>看电量和总功率，也能逐路查看输入、输出和快充协议。</p></figcaption></figure>
+        <figure id="cells"><a class="photo" href="wechat/cells.png"><img src="wechat/cells.png" width="367" height="794" loading="lazy" alt="下滑查看四节电压、11 mV 压差、回路状态和温度"></a><figcaption><h3>电芯详情</h3><p>下滑看每节电压、最大压差、回路状态和温度。显示项目随保护板和固件而异。</p></figcaption></figure>
+        <figure id="device"><a class="photo" href="wechat/device.png"><img src="wechat/device.png" width="367" height="794" loading="lazy" alt="小程序设备页展示主板、保护板和 ESP32-C3 蓝牙固件升级入口"></a><figcaption><h3>设备管理</h3><p>核对主板和保护板信息。配套开发版支持手机校时，C3 还可通过微信升级。</p></figcaption></figure>
+      </div>
+      <p class="shot-note">开发版模拟器截图，数据和版本仅作演示。点图放大。</p>
+    </section>
     <section class="frame block" id="download">
       <div class="heading"><h2>选择固件</h2><a href="https://github.com/Jasonbroker/solis-300w/releases">历史版本 ↗</a></div>
       <p class="notice"><strong>仅适用于原厂 BL</strong>。已装 Next BL 请勿刷入以下 APP.BIN。</p>
@@ -53,19 +92,10 @@
         </article>
         <article>
           <h3>Beta 4 <small>v0.3.0-beta.4+85</small></h3>
-          <p>新增苹果风格和端口限额回读。蓝牙扩展支持微信小程序查看充电信息，也能连接兼容的蓝牙保护板。</p>
-          <div class="actions"><a class="primary" href="bluetooth.html#install">下载与安装 ↓</a><a href="bluetooth.html#wiring">四线接法 →</a></div>
+          <p>新增苹果风格和端口限额回读。可选蓝牙扩展，发布包附带 CH582F 固件。</p>
+          <div class="actions"><a class="primary" href="bluetooth.html#install">下载与安装 ↓</a><a href="bluetooth.html#wiring">CH582F 接线 →</a></div>
         </article>
       </div>
-    </section>
-    <section class="frame block features">
-      <div class="heading"><h2>电池与充放电</h2><span>480 × 320 模拟界面</span></div>
-      <div class="triplet">
-        <figure><a class="photo" href="screens/battery.png"><img src="screens/battery.png" width="480" height="320" alt="电池详情模拟界面"></a><figcaption><h3>电芯详情</h3><p>点左上角电量，查看单节电压和压差。</p></figcaption></figure>
-        <figure><a class="photo" href="recording.png"><img src="recording.png" width="480" height="320" alt="单体均压曲线和累计电量"></a><figcaption><h3>充放电记录</h3><p>采样间隔可选 1–10 分钟，回看均压曲线与累计电量。</p></figcaption></figure>
-        <figure><a class="photo" href="bluetooth/phone.png"><img src="bluetooth/phone.png" width="480" height="320" alt="在高级设置中开启手机查看"></a><figcaption><h3>微信小程序 <small>Beta</small></h3><p>在「设置 → 高级」开启手机查看。小程序开发版可查看电池和端口数据，仅供读取。</p></figcaption></figure>
-      </div>
-      <aside><strong>蓝牙保护板</strong> 按编号选择附近的保护板，开机自动重连。可用设置随型号而异。<a href="bluetooth.html#features">功能与兼容型号 →</a></aside>
     </section>
   </main>
   <footer class="frame">
