@@ -2,7 +2,7 @@
 if (document.querySelector('.product')) {
   const hash = location.hash;
   if (new URLSearchParams(location.search).has('view') ||
-      (hash && !['#module', '#top', '#shop', '#qq'].includes(hash))) {
+      (hash && !['#module', '#top', '#shop', '#qq', '#qq2'].includes(hash))) {
     location.replace('manual.html' + location.search + hash);
   }
 }
