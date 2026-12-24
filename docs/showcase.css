@@ -36,13 +36,15 @@ nav a[aria-current]::after { content:""; position:absolute; inset:auto 0 0; heig
 }
 .lead { display:flex; align-items:center; justify-content:space-between }
 .product .lead { justify-content:flex-end; min-height:clamp(320px,42vw,850px) }
-.product .lead>div { width:36% }
+.product .lead>div { width:38% }
 .eyebrow { display:flex; gap:10px; align-items:center; font-weight:600; letter-spacing:1.5px; font-size:14px }
 .eyebrow::before { content:""; width:24px; height:3px; background:#ff7535 }
 h1 { font-size:clamp(44px,6.7vw,90px); letter-spacing:-.052em; line-height:1.06; margin:14px 0 12px }
 h1 span { color:#ff7637 }
 .hero p { font-size:clamp(15px,1.36vw,19px); color:#fff0e3 }
 .actions { gap:24px; margin-top:30px; font-size:15px; font-weight:620 }
+.product .actions { flex-wrap:wrap; gap:12px clamp(12px,1.55vw,22px) }
+.product .actions a { white-space:nowrap }
 .hero a:not(.primary):hover { color:#ffac77 }
 .primary { display:inline-flex; align-items:center; gap:12px; padding:11px 21px; border-radius:9px; background:#fcfcfa; color:#171614; font-weight:670 }
 .primary:hover { background:#ffdcc1; color:#301500 }
@@ -68,6 +70,15 @@ aside a { margin-left:auto }
 .mosaic a { min-height:0; grid-area:auto }
 .mosaic a:first-child { grid-row:span 2 }
 .mosaic img { position:absolute; inset:0 }
+.album .heading { margin-bottom:12px }
+.album .mosaic { margin-block:22px }
+.model { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px }
+.model h3 { font-size:21px }
+.model .primary { font-size:15px; background:#af380b; color:white }
+.model .primary:hover { background:#783522 }
+.album details { margin-top:16px; font-size:15px }
+.album summary { cursor:pointer; font-weight:620; color:var(--accent) }
+.album details p { max-width:50em; font-size:15px }
 .buy { align-items:center }
 dl div { padding:15px 0; gap:18px }
 dl div+div { border-top:1px solid var(--hair) }
@@ -102,10 +113,12 @@ small { display:inline-block; letter-spacing:0; font-size:14px; font-weight:550;
 .triplet .photo { border-radius:10px }
 @media (max-width:950px) {
   .frame { width:91% }
-  .product .lead>div { width:39% }
+  .product .lead>div { width:40% }
   .versions { gap:14px }
   article { padding:22px 18px }
   .actions { gap:14px; font-size:14px }
+  .product .actions { font-size:13px }
+  .product .actions .primary { padding:11px 12px; gap:6px }
   .primary { padding:11px 15px }
   .buy { grid-template-columns:4fr 5fr }
   aside { display:block }
