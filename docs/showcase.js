@@ -51,7 +51,7 @@ if (typeof HTMLDialogElement !== 'undefined') {
     link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      viewer.querySelector('img').src = link.href;
+      viewer.querySelector('img').src = link.querySelector('picture img')?.currentSrc || link.href;
       viewer.querySelector('img').alt = link.querySelector('img').alt;
       viewer.showModal();
     });

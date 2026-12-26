@@ -8,8 +8,8 @@
   <meta name="description" content="狼兵电子 PD300W 的非官方触屏固件。查看 Solis 模拟界面、下载正式版和蓝牙 Beta，了解推荐搭配 BQ40Z80、开放生态与微信小程序。">
   <link rel="icon" href="sun.svg">
   <link rel="stylesheet" href="palette.css?v=1">
-  <link rel="stylesheet" href="showcase.css?v=7">
-  <script defer src="showcase.js?v=5"></script>
+  <link rel="stylesheet" href="showcase.css?v=8">
+  <script defer src="showcase.js?v=6"></script>
 </head>
 <body>
 <div class="showcase firmware" id="top">
@@ -30,7 +30,7 @@
         <div>
           <div class="eyebrow">PD300W · 非官方触屏固件</div>
           <h1>Solis<span>.</span></h1>
-          <p>分开显示端口功率与电池功率。<br>选装蓝牙模块，手机也能看。</p>
+          <p>分开显示端口功率与电池功率。<br>选装蓝牙模块，微信可调 USB 功率。</p>
           <div class="actions"><a class="primary" href="#download">下载固件 <span>↓</span></a><a href="#bluetooth">蓝牙扩展 ↓</a><a href="manual.html">在线试用 →</a></div>
         </div>
         <figure class="demo">
@@ -55,7 +55,7 @@
     </section>
     <section class="frame block expansion" id="bluetooth">
       <div class="heading"><h2>蓝牙模块 <small>可选插件</small></h2><a href="bluetooth.html#features">兼容型号与功能 →</a></div>
-      <p class="intro">一块模块可同时连接蓝牙保护板和手机。使用有线 BQ40Z80 时，也可加装模块用微信查看数据。</p>
+      <p class="intro">一块模块可同时连接蓝牙保护板和手机。使用有线 BQ40Z80 时，也可加装模块用微信查看数据、设置 USB 限额。</p>
       <div class="radio-features">
         <div>
           <h3>开放生态 · 蓝牙保护板</h3>
@@ -66,24 +66,26 @@
         <a class="photo" href="bluetooth/multi-scan.png"><img src="bluetooth/multi-scan.png" width="480" height="320" loading="lazy" alt="PD300 设置页按编号选择蓝牙保护板的模拟界面"></a>
       </div>
       <div class="modules">
-        <div><h3>CH582F <small>v13 · USB 更新</small></h3><p>Super Mini 通过 USB 安装和更新。C 接 B13，D 接 B12。</p><a href="bluetooth.html#ch582">CH582F 刷写与接线 →</a></div>
-        <div><h3>ESP32-C3 <small>v15 · 微信升级</small></h3><p>4 MB 版通过 USB 首刷，后续可用微信升级。C 接 GPIO7，D 接 GPIO6。</p><a href="bluetooth.html#c3">ESP32-C3 刷写与接线 →</a></div>
+        <div><h3>CH582F <small>v14 · USB 更新</small></h3><p>Super Mini 通过 USB 安装和更新。C 接 B13，D 接 B12。</p><a href="bluetooth.html#ch582">CH582F 刷写与接线 →</a></div>
+        <div><h3>ESP32-C3 <small>v16 · 微信升级</small></h3><p>4 MB 版通过 USB 首刷，后续可用微信升级。C 接 GPIO7，D 接 GPIO6。</p><a href="bluetooth.html#c3">ESP32-C3 刷写与接线 →</a></div>
       </div>
     </section>
     <section class="frame block wechat" id="wechat">
       <div class="heading"><h2>微信小程序</h2><a href="bluetooth.html#phone">如何连接手机 →</a></div>
-      <p class="intro">在「设置 → 高级」开启手机查看，用 Solis 连接附近的 PD300W。蚂蚁仅支持查看，锂安参数在机身设置。</p>
+      <p class="intro">Solis 1.4.0 可分别设置三路 USB 的输入、输出功率与限流。首次控制需在机身<a href="bluetooth.html#control">核对配对码</a>。蚂蚁只读，锂安参数在机身设置。</p>
       <div class="phone-switch" role="group" aria-label="选择小程序截图" hidden>
         <button type="button" aria-pressed="true" aria-controls="monitor">实时监测</button>
+        <button type="button" aria-pressed="false" aria-controls="settings">参数设置</button>
         <button type="button" aria-pressed="false" aria-controls="cells">电芯详情</button>
         <button type="button" aria-pressed="false" aria-controls="device">设备管理</button>
       </div>
       <div class="phones triplet">
-        <figure id="monitor" class="selected"><a class="photo" href="wechat/monitor.png"><img src="wechat/monitor.png" width="367" height="794" loading="lazy" alt="小程序实时监测，电量 84%，USB1 和 USB2 合计输出 55 W"></a><figcaption><h3>实时监测</h3><p>看电量和总功率，也能逐路查看输入、输出和快充协议。</p></figcaption></figure>
-        <figure id="cells"><a class="photo" href="wechat/cells.png"><img src="wechat/cells.png" width="367" height="794" loading="lazy" alt="下滑查看四节电压、11 mV 压差、回路状态和温度"></a><figcaption><h3>电芯详情</h3><p>下滑看每节电压、最大压差、回路状态和温度。显示项目随保护板和固件而异。</p></figcaption></figure>
-        <figure id="device"><a class="photo" href="wechat/device.png"><img src="wechat/device.png" width="367" height="794" loading="lazy" alt="小程序设备页展示主板、保护板和 ESP32-C3 蓝牙固件升级入口"></a><figcaption><h3>设备管理</h3><p>核对主板和保护板信息。连接后自动校时。用配套小程序的「设备」页可升级 C3。</p></figcaption></figure>
+        <figure id="monitor" class="selected"><a class="photo" href="wechat/monitor.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/monitor-dark.png"><img src="wechat/monitor.png" width="390" height="844" loading="lazy" alt="小程序实时监测，电量 84%，USB1 和 USB2 合计输出 55 W"></picture></a><figcaption><h3>实时监测</h3><p>看电量和总功率，也能逐路查看输入、输出和快充协议。</p></figcaption></figure>
+        <figure id="settings"><a class="photo" href="wechat/settings.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/settings-dark.png"><img src="wechat/settings.png" width="390" height="844" loading="lazy" alt="USB1 输入、输出功率限额与电池限流"></picture></a><figcaption><h3>参数设置</h3><p>设功率、IBUS 和 IBAT，写入后核对回读。USB1、USB2 还可切换协议。</p></figcaption></figure>
+        <figure id="cells"><a class="photo" href="wechat/cells.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/cells-dark.png"><img src="wechat/cells.png" width="390" height="844" loading="lazy" alt="下滑查看四节电压、11 mV 压差、回路状态和温度"></picture></a><figcaption><h3>电芯详情</h3><p>下滑看每节电压、最大压差、回路状态和温度。显示项目随保护板和固件而异。</p></figcaption></figure>
+        <figure id="device"><a class="photo" href="wechat/device.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/device-dark.png"><img src="wechat/device.png" width="390" height="844" loading="lazy" alt="小程序设备页展示主板、保护板和 ESP32-C3 蓝牙固件升级入口"></picture></a><figcaption><h3>设备管理</h3><p>核对主板和保护板信息。连接后自动校时。在「设备管理」升级 C3。</p></figcaption></figure>
       </div>
-      <p class="shot-note">开发版模拟器截图，数据和版本仅作演示。点图放大。</p>
+      <p class="shot-note">小程序编译模拟截图，数据和版本仅作演示。点图放大。</p>
     </section>
     <section class="frame block" id="download">
       <div class="heading"><h2>选择固件</h2><a href="https://github.com/Jasonbroker/solis-300w/releases">历史版本 ↗</a></div>
@@ -95,9 +97,9 @@
           <div class="actions"><a class="primary" href="https://github.com/Jasonbroker/solis-300w/releases/download/v0.2.2/APP.BIN">下载 APP.BIN ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.2.2">发布页 ↗</a></div>
         </article>
         <article>
-          <h3>Beta 7 <small>v0.3.0-beta.7+95</small></h3>
-          <p>新增有线 BQ40Z80 上次保护记录。已配套 Beta 6 的蓝牙模块无需重刷。</p>
-          <div class="actions"><a class="primary" href="bluetooth.html#install">下载与安装 ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0-beta.7">发布页 ↗</a><a href="bluetooth.html#wiring">接线 →</a></div>
+          <h3>Beta 8 <small>v0.3.0-beta.8+100</small></h3>
+          <p>新增微信端口设置。需 CH582F v14 或 ESP32-C3 v16。APP.BIN 仅适用于原厂 BL，Next BL 请勿刷入。</p>
+          <div class="actions"><a class="primary" href="bluetooth.html#install">下载与安装 ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0-beta.8">发布页 ↗</a><a href="bluetooth.html#wiring">接线 →</a></div>
         </article>
       </div>
     </section>

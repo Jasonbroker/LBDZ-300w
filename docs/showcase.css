@@ -318,3 +318,12 @@ small { display:inline-block; letter-spacing:0; font-size:14px; font-weight:550;
 .viewer::backdrop { background:#080603e8 }
 .viewer img:not([hidden]) { max-height:90dvh; object-fit:contain; cursor:zoom-out }
 .viewer button { position:absolute; top:9px; right:9px; border-radius:50%; background:#161413c9; color:white; font:28px/42px system-ui; width:42px }
+
+.phones picture { display:block }
+@media (min-width:701px) {
+  .phones.triplet { grid-template-columns:repeat(4,minmax(0,1fr)); gap:2.5% }
+  .phones .photo { width:100% }
+}
+@media (max-width:360px) {
+  .phone-switch button { font-size:12px }
+}
