@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} · Solis 300W</title>
-  <meta name="description" content="PD300 蓝牙 Beta 原厂 BL 安装指南。选购 CH582F Super Mini 或 ESP32-C3、接四根线、连接锂安 LABMS 和用微信查看电池与端口读数。">
+  <meta name="description" content="PD300 蓝牙 Beta 原厂 BL 安装指南。选购 CH582F Super Mini 或 ESP32-C3、接四根线、连接蚂蚁 BLE 或锂安 LABMS 和用微信查看电池与端口读数。">
   <link rel="icon" href="sun.svg">
   <link rel="stylesheet" href="manual.css?v=4">
   <style>
@@ -48,7 +48,7 @@
   <div class="intro"><div class="wrap">
     <div class="tag">PD300 <span>/</span> BLUETOOTH BETA</div>
     <h1>{{ page.title }}</h1>
-    <p>CH582F 和 ESP32-C3 均已装机验证。选一块，接四根线，手机和蓝牙保护板可以同时连接。</p>
+    <p>新增蚂蚁 BLE 只读支持。CH582F 和 ESP32-C3 都能切换品牌，同时连接手机和一块保护板。</p>
     <div class="jump"><a href="#ch582">CH582F 首刷</a><a href="#c3">ESP32-C3 首刷</a><a href="#wiring">接线对照 ↓</a></div>
   </div></div>
   <div class="wrap manual">
@@ -59,7 +59,9 @@
       <a href="#ch582">CH582F 首刷</a>
       <a href="#c3">ESP32-C3 首刷</a>
       <a href="#wiring">接线</a>
-      <a href="#pair">连接锂安</a>
+      <a href="#pair">切换保护板</a>
+      <a href="#ant">蚂蚁详情</a>
+      <a href="#lian">锂安设置</a>
       <a href="#phone">手机查看</a>
       <a href="#ota">C3 蓝牙升级</a>
       <a href="#help">常见问题</a>
@@ -68,6 +70,6 @@
     <article>{{ content }}</article>
   </div>
 </main>
-<footer class="wrap"><a href="manual.html">← 使用手册</a><a href="https://github.com/Jasonbroker/solis-300w/tree/v0.3.0-beta.5">Beta 源码 ↗</a></footer>
+<footer class="wrap"><a href="manual.html">← 使用手册</a><a href="https://github.com/Jasonbroker/solis-300w/tree/v0.3.0-beta.6">Beta 源码 ↗</a></footer>
 </body>
 </html>

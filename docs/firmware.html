@@ -57,18 +57,19 @@
         <div>
           <h3>开放生态 · 蓝牙保护板</h3>
           <p>在「设置 → 保护板 → 蓝牙连接」按编号选板，下次自动重连。同步电量、整包电压、电流和每节电压。</p>
-          <p>目前已适配锂安 LABMS B103-30A，可在机身查看保护记录、修改支持的参数。</p>
+          <p><strong>新增蚂蚁 BLE 2–6S</strong>，可查看健康度、充放电回路和均衡模式，暂不支持写入。<a href="bluetooth.html#ant">查看兼容范围与界面 →</a></p>
+          <p>锂安 LABMS B103-30A 继续支持机身设置和保护记录。两种品牌共用同一套模块固件。</p>
         </div>
-        <a class="photo" href="bluetooth/scan.png"><img src="bluetooth/scan.png" width="480" height="320" loading="lazy" alt="PD300 设置页按编号选择蓝牙保护板的模拟界面"></a>
+        <a class="photo" href="bluetooth/multi-scan.png"><img src="bluetooth/multi-scan.png" width="480" height="320" loading="lazy" alt="PD300 设置页按编号选择蓝牙保护板的模拟界面"></a>
       </div>
       <div class="modules">
-        <div><h3>CH582F <small>v12 · 已装机验证</small></h3><p>Super Mini 通过 USB 安装和更新。C 接 B13，D 接 B12。</p><a href="bluetooth.html#ch582">CH582F 刷写与接线 →</a></div>
-        <div><h3>ESP32-C3 <small>v14 · 已装机验证</small></h3><p>4 MB 版通过 USB 首刷，后续可用微信升级。C 接 GPIO7，D 接 GPIO6。</p><a href="bluetooth.html#c3">ESP32-C3 刷写与接线 →</a></div>
+        <div><h3>CH582F <small>v13 · USB 更新</small></h3><p>Super Mini 通过 USB 安装和更新。C 接 B13，D 接 B12。</p><a href="bluetooth.html#ch582">CH582F 刷写与接线 →</a></div>
+        <div><h3>ESP32-C3 <small>v15 · 微信升级</small></h3><p>4 MB 版通过 USB 首刷，后续可用微信升级。C 接 GPIO7，D 接 GPIO6。</p><a href="bluetooth.html#c3">ESP32-C3 刷写与接线 →</a></div>
       </div>
     </section>
     <section class="frame block wechat" id="wechat">
       <div class="heading"><h2>微信小程序</h2><a href="bluetooth.html#phone">如何连接手机 →</a></div>
-      <p class="intro">在「设置 → 高级」开启手机查看，用 Solis 连接附近的 PD300W。充放电和保护参数在机身设置。</p>
+      <p class="intro">在「设置 → 高级」开启手机查看，用 Solis 连接附近的 PD300W。蚂蚁仅支持查看，锂安参数在机身设置。</p>
       <div class="phone-switch" role="group" aria-label="选择小程序截图" hidden>
         <button type="button" aria-pressed="true" aria-controls="monitor">实时监测</button>
         <button type="button" aria-pressed="false" aria-controls="cells">电芯详情</button>
@@ -91,9 +92,9 @@
           <div class="actions"><a class="primary" href="https://github.com/Jasonbroker/solis-300w/releases/download/v0.2.2/APP.BIN">下载 APP.BIN ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.2.2">发布页 ↗</a></div>
         </article>
         <article>
-          <h3>Beta 5 <small>v0.3.0-beta.5+93</small></h3>
-          <p>新增 ESP32-C3 蓝牙扩展、微信自动校时和 XT30 本次上电容量积分。继续支持 CH582F。</p>
-          <div class="actions"><a class="primary" href="bluetooth.html#install">下载与安装 ↓</a><a href="bluetooth.html#wiring">两款模块接线 →</a></div>
+          <h3>Beta 6 <small>v0.3.0-beta.6+94</small></h3>
+          <p>新增蚂蚁 BLE 只读支持。请配套更新 PD300 主板与所选蓝牙模块，微信查看使用 Solis 1.3.0。</p>
+          <div class="actions"><a class="primary" href="bluetooth.html#install">下载与安装 ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0-beta.6">发布页 ↗</a><a href="bluetooth.html#wiring">接线 →</a></div>
         </article>
       </div>
     </section>
