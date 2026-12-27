@@ -16,9 +16,11 @@
 #hint:hover { color:var(--rust) }
 .firmware .actions { flex-wrap:wrap; row-gap:12px }
 .versions article .actions { gap:12px 20px; margin-top:24px }
-.versions article .primary { color:var(--page) }
-.versions article:nth-child(2) .primary,
-.versions article .primary:hover { color:#fff }
+.versions article:first-child { background:var(--tint) }
+.versions article:first-child .primary { background:#af380b; color:white }
+.versions article:nth-child(2) { background:var(--panel) }
+.versions article:nth-child(2) .primary { background:var(--ink); color:var(--page) }
+.versions article .primary:is(:hover,:focus-visible) { background:#783522; color:white }
 .versions h3 small { font-variant-numeric:tabular-nums }
 .more-files { margin-top:12px }
 .more-files summary { min-height:46px; font-size:15px; font-weight:570 }
@@ -94,4 +96,14 @@
   .firmware .primary { padding-inline:11px }
   .versions article .actions { gap:12px }
   .firmware .lead-copy .actions a { gap:3px }
+}
+
+.more-files .links[aria-label] { align-items:center; gap:0 16px; font-variant-numeric:tabular-nums }
+.more-files .links strong { min-width:3em }
+@media (max-width:540px) {
+  .more-files .links[aria-label] { gap:0 10px; font-size:14px }
+  .more-files .links[aria-label] a { font-size:inherit }
+}
+@media (max-width:359px) {
+  .more-files .links strong { flex-basis:100% }
 }

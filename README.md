@@ -18,8 +18,9 @@
 
 | 需求 | 入口 |
 | --- | --- |
-| 使用经典界面 | [正式版 v0.2.2](https://github.com/Jasonbroker/solis-300w/releases/tag/v0.2.2) · [经典交互手册](https://jasonbroker.github.io/LBDZ-300w/manual.html) |
-| 体验仪表盘、停充排查与用电记录 | [Beta 9 +103](https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0-beta.9) · [点按演示](https://jasonbroker.github.io/LBDZ-300w/feature/) · [功能指南](https://jasonbroker.github.io/LBDZ-300w/firmware.html#features) |
+| 日常使用、仪表盘与用电记录 | [正式版 v0.3.0+103](https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0) · [点按演示](https://jasonbroker.github.io/LBDZ-300w/feature/) · [功能指南](https://jasonbroker.github.io/LBDZ-300w/firmware.html#features) |
+| 试用合并后的开发版本 | [测试版 v0.3.1-beta.1+104](https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.1-beta.1) · [微信 1.4.2 与 CH582 分区升级](https://jasonbroker.github.io/LBDZ-300w/bluetooth.html#ota) |
+| 回看经典界面 | [旧版 v0.2.2](https://github.com/Jasonbroker/solis-300w/releases/tag/v0.2.2) · [经典交互手册](https://jasonbroker.github.io/LBDZ-300w/manual.html) |
 | 安装与升级 | [主板](https://jasonbroker.github.io/LBDZ-300w/bluetooth.html#install) · [蓝牙接线](https://jasonbroker.github.io/LBDZ-300w/bluetooth.html#wiring) · [手机绑定](https://jasonbroker.github.io/LBDZ-300w/bluetooth.html#control) · [模块升级](https://jasonbroker.github.io/LBDZ-300w/bluetooth.html#ota) |
 
 公开的 `APP.BIN` 仅适用于原厂 BL，已安装 Next BL 请勿刷入。
