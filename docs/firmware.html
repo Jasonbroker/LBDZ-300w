@@ -222,12 +222,12 @@
         <button type="button" aria-pressed="false" aria-controls="device">设备管理</button>
       </div>
       <div class="phones triplet">
-        <figure id="monitor" class="selected"><a class="photo" href="wechat/monitor.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/monitor-dark.png"><img src="wechat/monitor.png" width="390" height="844" loading="lazy" alt="小程序实时监测，电量 84%，USB1 和 USB2 合计输出 55 W"></picture></a><figcaption><h3>实时监测</h3><p>看电量和总功率，也能逐路查看输入、输出和快充协议。</p></figcaption></figure>
+        <figure id="monitor" class="selected"><a class="photo" href="wechat/monitor.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/monitor-dark.png"><img src="wechat/monitor.png" width="390" height="844" loading="lazy" alt="小程序实时监测，电量 84%，USB1 和 USB2 合计输出 55 W"></picture></a><figcaption><h3>实时监测</h3><p>两列看三路 USB 和 XT30 的功率、方向与协议。点 USB 口可调参数。</p></figcaption></figure>
         <figure id="settings"><a class="photo" href="wechat/settings.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/settings-dark.png"><img src="wechat/settings.png" width="390" height="844" loading="lazy" alt="USB1 输入、输出功率限额与电池限流"></picture></a><figcaption><h3>参数设置</h3><p>设功率、IBUS 和 IBAT，写入后核对回读。USB1、USB2 还可切换协议。</p></figcaption></figure>
         <figure id="cells"><a class="photo" href="wechat/cells.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/cells-dark.png"><img src="wechat/cells.png" width="390" height="844" loading="lazy" alt="下滑查看四节电压、11 mV 压差、回路状态和温度"></picture></a><figcaption><h3>电芯详情</h3><p>下滑看每节电压、最大压差、回路状态和温度。显示项目随保护板和固件而异。</p></figcaption></figure>
-        <figure id="device"><a class="photo" href="wechat/device.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/device-dark.png"><img src="wechat/device.png" width="390" height="844" loading="lazy" alt="小程序设备页展示主板、保护板和 ESP32-C3 蓝牙固件升级入口"></picture></a><figcaption><h3>设备管理</h3><p>核对主板和保护板信息。连接后自动校时。在「设备管理」升级 C3。</p></figcaption></figure>
+        <figure id="device"><a class="photo" href="wechat/device.png"><picture><source media="(prefers-color-scheme: dark)" srcset="wechat/device-dark.png"><img src="wechat/device.png" width="390" height="844" loading="lazy" alt="小程序设备页展示主板、保护板和 ESP32-C3 蓝牙固件升级入口"></picture></a><figcaption><h3>设备管理</h3><p>核对主板和模块版本。找不到升级按钮时，先查<a href="bluetooth.html#ota">模块升级方式</a>。</p></figcaption></figure>
       </div>
-      <p class="shot-note">小程序编译模拟截图，数据和版本仅作演示。点图放大。</p>
+      <p class="shot-note">实时监测和电芯详情为 1.4.2 体验版，设置和 C3 升级为 1.4.0。均为编译模拟截图，点图放大。</p>
     </section>
   </main>
   <footer class="frame">
