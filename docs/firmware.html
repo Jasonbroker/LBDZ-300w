@@ -73,7 +73,7 @@
       </div>
       <details id="files" class="more-files">
         <summary>离线演示、安装手册与校验文件</summary>
-        <p>主板只用 APP.BIN。下列文件留在电脑上，HTML 文件用浏览器打开。已在用 CH582F 独立版 v14 或 ESP32-C3 v16 的用户，无需重复刷蓝牙模块。</p>
+        <p>主板只用 APP.BIN。下列文件留在电脑上，HTML 文件用浏览器打开。离线演示的开发者选项、XT30 独立积分以开发机为例，公开版请对照<a href="feature/?view=meter-dev">在线画面</a>。已在用 CH582F 独立版 v14 或 ESP32-C3 v16 的用户，无需重复刷蓝牙模块。</p>
         <div class="links"><a href="https://github.com/Jasonbroker/solis-300w/releases/download/v0.3.0-beta.9/Solis-Dashboard.html">离线演示 ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/download/v0.3.0-beta.9/PD300-Bluetooth.html">离线安装手册 ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases/download/v0.3.0-beta.9/SHA256SUMS">Beta 9 校验清单 ↓</a><a href="https://github.com/Jasonbroker/solis-300w/releases">历史版本 ↗</a></div>
       </details>
     </section>
@@ -112,7 +112,7 @@
         <details id="limits" data-keywords="USB1 USB2 USB3 充放电 功率上限 端口限流 电池限流 试算 自动 手动 功率限制 auto IBUS IBAT 协议 电流 小电流 30s">
           <summary><span>端口功率</span><strong>怎么单独限流，或者恢复自动？</strong></summary>
           <div class="answer">
-            <p>点底部 USB 端口看近 30 秒功率、方向、协议、电压和电流。右上角「功率上限」分别设置输入、输出功率，端口侧电流 IBUS 和本路电池侧电流 IBAT。后者只限制这一路。试算可改变假定电压和线材电流，不会改变输出。<br>要撤销手动端口限流，点「双向恢复自动 → 保存更改」。只重置两格端口电流，保留功率和电池侧上限。</p>
+            <p>点底部 USB 端口看近 30 秒功率、方向、协议、电压和电流。右上角「功率上限」分别设置输入、输出功率，端口侧电流 IBUS 和本路电池侧电流 IBAT。后者只限制这一路。试算可改变假定电压和线材电流，不会改变输出。<br>耳机、手环等负载可在端口页下方开启小电流模式。要撤销手动端口限流，点「双向恢复自动 → 保存更改」。只重置两格端口电流，保留功率和电池侧上限。</p>
             <div class="links"><a href="feature/?view=port1">USB1 →</a><a href="feature/?view=port2">USB2 →</a><a href="feature/?view=port3">USB3 →</a><a href="feature/?view=budget">试算 →</a><a href="feature/?view=meter-limits-manual">恢复自动 →</a><a href="feature/?view=limit-keypad">数字键盘 →</a></div>
           </div>
         </details>
@@ -133,7 +133,7 @@
         <details id="pack" data-keywords="换电池 换包 3S 4S 5S 6S 串数 组数 化学体系 磷酸铁锂 三元 模式 强启 储能 桌充 欠压 满充 容量">
           <summary><span>电池与电源</span><strong>换电池包后，哪些设置要复核？</strong></summary>
           <div class="answer">
-            <p>进入「设置 → 电池与电源」，选储能、强启或桌充，再核对电池类型、串数、容量、欠压设置和模块满充参考。可靠的保护板串数与设置不符时会提醒，不会仅凭总电压改串数。<br>换电池后先核对电池参数和接线再充电。同型号、同串数也可能是另一块电池，请在「用电记录 → 电池」主动开始新一轮。</p>
+            <p>进入「设置 → 电池与电源」，选储能、强启或桌充，再核对电池类型、串数、容量、欠压设置和模块满充参考。可靠的保护板串数与设置不符时会提醒，不会仅凭总电压改串数。<br>桌充保留原电池设置，不保证与电池隔离。换电池后先核对电池参数和接线再充电。同型号、同串数也可能是另一块电池，请在「用电记录 → 电池」主动开始新一轮。</p>
             <div class="links"><a href="feature/?view=meter-pack">模式与串数 →</a><a href="feature/?view=meter-chemistry">电池类型 →</a><a href="feature/?view=meter-mismatch">串数不符 →</a><a href="feature/?view=meter-cap">设置容量 →</a><a href="feature/?view=use-reset">开始新一轮 →</a></div>
           </div>
         </details>
@@ -189,8 +189,8 @@
         <details id="upgrade" data-keywords="重启 原厂 BL Next BL 固件 下载 IAP 版本号 开发者 USB 调试 更新 兼容 刷机 升级盘 关于">
           <summary><span>系统与升级</span><strong>如何确认版本？从哪进入升级？</strong></summary>
           <div class="answer">
-            <p>在「设置 → 开发者选项 → 关于」核对版本。USB 调试只在连接可信电脑时开启。升级前记录原设置，断开负载、关闭 DC 和 MPPT，保持供电稳定。<br>公开下载的 APP.BIN 只用于原厂 BL。演示部分画面来自开发机，A/B 分区和 Next BL 入口取决于安装环境。若设备已装 Next BL，不要使用这里的通用下载。</p>
-            <div class="links"><a href="feature/?view=meter-dev">开发机示例 →</a><a href="bluetooth.html#install">安装步骤 →</a><a href="#download">主板下载 →</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0-beta.9">版本差异 ↗</a></div>
+            <p>在「设置 → 开发者选项 → 关于」核对版本。USB 调试只在连接可信电脑时开启。升级前记录原设置，断开负载、关闭 DC 和 MPPT，保持供电稳定。<br>公开下载的 APP.BIN 只用于原厂 BL。本页在线演示对应原厂 BL 版，可看到普通重启和原厂升级入口。离线演示的开发机另有 A/B 选区和 Next BL。若设备已装 Next BL，不要使用这里的通用下载。</p>
+            <div class="links"><a href="feature/?view=meter-dev">开发者选项 →</a><a href="feature/?view=meter-about">核对版本 →</a><a href="bluetooth.html#install">安装步骤 →</a><a href="#download">主板下载 →</a><a href="https://github.com/Jasonbroker/solis-300w/releases/tag/v0.3.0-beta.9">版本差异 ↗</a></div>
           </div>
         </details>
       </div>
@@ -203,7 +203,7 @@
           <h3>开放生态 · 蓝牙保护板</h3>
           <p>在「设置 → 保护板 → 蓝牙连接」按编号选板，下次自动重连。同步电量、整包电压、电流和每节电压。</p>
           <p><strong>蚂蚁 BLE 2–6S</strong>，可查看健康度、充放电回路和均衡模式，暂不支持写入。<a href="bluetooth.html#ant">查看兼容范围与界面 →</a></p>
-          <p>锂安 LABMS B103-30A 支持机身设置和保护记录。两种品牌共用同一套模块固件。</p>
+          <p><a href="bluetooth.html#lian">锂安 LA-103 / B103-30A</a> 支持在机身读取 37 项参数、逐项修改并回读，还能查看最近 24 个保护记录槽位。两种品牌共用同一套模块固件。</p>
         </div>
         <a class="photo" href="bluetooth/multi-scan.png"><img src="bluetooth/multi-scan.png" width="480" height="320" loading="lazy" alt="PD300 设置页按编号选择蓝牙保护板的模拟界面"></a>
       </div>
